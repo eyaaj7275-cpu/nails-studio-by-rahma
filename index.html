@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nail Studio by Rahma — Ongles, Cils &amp; Soins Haute Élégance</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="entete-luxe">
+    <div class="conteneur-nav">
+      <a href="#accueil" class="marque-studio">
+        <span class="monogramme" aria-hidden="true">R</span>
+        <span class="titre-marque">
+          <strong>Nail Studio</strong>
+          <em>by Rahma</em>
+        </span>
+      </a>
+
+      <nav class="liens-nav" aria-label="Navigation principale">
+        <a href="#univers">L'Atelier</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#reservation">Réserver</a>
+        <a href="#localisation">Accès</a>
+      </nav>
+
+      <div class="selecteur-tarif" role="group" aria-label="Mode tarifaire">
+        <button type="button" id="btnNormal" class="bouton-mode actif">Tarifs Normaux</button>
+        <button type="button" id="btnPromo" class="bouton-mode">Offre Fin d'Année</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section Hero -->
+  <section id="accueil" class="hero-marine">
+    <div class="hero-contenu">
+      <span class="etiquette-haut">@nailstudiobyrahma • Rahma Beauty House • WhatsApp : 55 601 072</span>
+      <h1>L'élégance du détail pour vos ongles, vos cils et vos soins.</h1>
+      <p class="hero-description">
+        Bienvenue chez <strong>Nail Studio by Rahma</strong>. Une adresse raffinée et
+        accueillante où la précision du geste, la douceur des soins et une ambiance apaisante se
+        réunissent. Parcourez les réalisations, basculez entre tarifs normaux et offre de fin
+        d'année, puis réservez en quelques clics.
+      </p>
+      <div class="hero-actions">
+        <a href="#reservation" class="bouton-or">Réserver un Rendez-vous</a>
+        <a href="#galerie" class="bouton-contour">Explorer les Slides</a>
+        <a id="lienHeroMaps" href="#" target="_blank" rel="noopener noreferrer" class="bouton-contour">
+          Localisation
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visuel">
+      <figure class="cadre-portrait">
+        <img
+          src="images/rahma.jpg"
+          alt="Rahma, fondatrice de Nail Studio by Rahma"
+          onerror="this.classList.add('img-manquante')"
+        />
+        <figcaption>
+          <span class="pastille-etat" id="badgeHero">Tarifs Normaux</span>
+          <strong>Rahma — Fondatrice</strong>
+          <p id="sousTitreHero">Gel capsule, cil à cil, vernis permanent et soins mains &amp; pieds.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- L'Atelier & Le Local -->
+  <section id="univers" class="section-page">
+    <div class="en-tete-section">
+      <span class="sur-titre">RAHMA BEAUTY HOUSE</span>
+      <h2>Un Espace Chic &amp; Apaisant</h2>
+    </div>
+
+    <div class="grille-univers">
+      <div class="visuel-espace">
+        <img
+          src="images/studio.jpg"
+          alt="Intérieur du studio Nail Studio by Rahma"
+          onerror="this.classList.add('img-manquante')"
+        />
+      </div>
+      <div class="texte-espace">
+        <h3>Savoir-Faire &amp; Sérénité</h3>
+        <p>
+          Chez <strong>Nail Studio by Rahma</strong>, chaque séance est pensée pour votre confort :
+          finitions nettes, conseils adaptés à la forme de vos ongles et de votre regard, et
+          accueil attentif.
+        </p>
+        <ul class="liste-points">
+          <li><strong>Gel capsule + vernis permanent :</strong> tenue éclatante et lignes soignées</li>
+          <li><strong>Cil à cil :</strong> pose délicate pour un regard défini et naturel</li>
+          <li><strong>Soin des pieds &amp; soin des mains :</strong> mise en beauté et vernis permanent</li>
+        </ul>
+        <a href="#reservation" class="bouton-or petit">Choisir Mon Créneau</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diaporama Multi-Slides -->
+  <section id="galerie" class="section-page">
+    <div class="ligne-titre">
+      <div>
+        <span class="sur-titre">DIAPORAMA RÉALISATIONS</span>
+        <h2>Modèles &amp; Prestations en Slides</h2>
+      </div>
+      <div class="commandes-diapo">
+        <button type="button" id="btnAutoSlide" class="bouton-pilule">⏸ Auto : Activé</button>
+        <button type="button" id="btnPrecedent" class="bouton-cercle" aria-label="Diapositive précédente">←</button>
+        <button type="button" id="btnSuivant" class="bouton-cercle" aria-label="Diapositive suivante">→</button>
+      </div>
+    </div>
+
+    <div class="cadre-carrousel">
+      <div class="piste-carrousel" id="pisteCarrousel">
+        <!-- Slide 1 -->
+        <article class="diapositive">
+          <div class="image-diapo">
+            <img
+              src="images/nails-gloss.jpg"
+              alt="Manucure brillante élégante"
+              onerror="this.classList.add('img-manquante')"
+            />
+          </div>
+          <div class="contenu-diapo">
+            <span class="numero-diapo">01 / 08</span>
+            <h3>Gel Capsule &amp; Brillance Douce</h3>
+            <p>Silhouette nette et fini lumineux pour une allure élégante au quotidien.</p>
+            <button type="button" class="bouton-choisir-diapo" data-service="gel_capsule">
+              Sélectionner Gel Capsule →
+            </button>
+          </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="diapositive">
+          <div class="image-diapo">
+            <img
+              src="images/nails-coral.jpg"
+              alt="Pose manucure teinte corail"
+              onerror="this.classList.add('img-manquante')"
+            />
+          </div>
+          <div class="contenu-diapo">
+            <span class="numero-diapo">02 / 08</span>
+            <h3>Manucure Teinte Corail &amp; Soin</h3>
+            <p>Nuance chaleureuse et soignée associée au soin des mains.</p>
+            <button type="button" class="bouton-choisir-diapo" data-service="soin_mains">
+              Sélectionner Soin des Mains →
+            </button>
+          </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="diapositive">
+          <div class="image-diapo">
+            <img
+              src="images/nails-black.jpg"
+              alt="French noire et éclat argenté"
+              onerror="this.classList.add('img-manquante')"
+            />
+          </div>
+          <div class="contenu-diapo">
+            <span class="numero-diapo">03 / 08</span>
+            <h3>French Noire &amp; Reflets Argent</h3>
+            <p>Contraste chic noir profond relevé d'un liseré argenté délicat.</p>
+            <button type="button" class="bouton-choisir-diapo" data-service="soin_mains">
+              Sélectionner Soin des Mains →
+            </button>
+          </div>
+        </article>
+
+        <!-- Slide 4 -->
+        <article class="diapositive">
+          <div class="image-diapo">
+            <img
+              src="images/lashes.jpg"
+              alt="Extensions de cils cil à cil"
+              onerror="this.classList.add('img-manquante')"
+            />
+          </div>
+          <div class="contenu-diapo">
+            <span class="numero-diapo">04 / 08</span>
+            <h3>Extensions Cil à Cil</h3>
+            <p>Pose légère cil par cil pour intensifier le regard avec finesse.</p>
+            <button type="button" class="bouton-choisir-diapo" data-service="cil_a_cil">
+              Sélectionner Cil à Cil →
+            </button>
+          </div>
+        </article>
+
+        <!-- Slide 5 -->
+        <article class="diapositive">
+          <div class="image-diapo">
+            <img
+              src="images/lashes-after.jpg"
+              alt="Résultat après pose d'extensions de cils"
+              onerror="this.classList.add('img-manquante')"
+            />
+          </div>
+          <div class="contenu-diapo">
+            <span class="numero-diapo">05 / 08</span>
+            <h3>Courbure &amp; Regard Sublimé</h3>
+            <p>Définition maîtrisée et tenue soignée pour un regard ouvert.</p>
+            <button type="button" class="bouton-choisir-diapo" data-service="cil_a_cil">
+              Sélectionner Cil à Cil →
+            </button>
+          </div>
+        </article>
+
+        <!-- Slide 6 -->
+        <article class="diapositive">
+          <div class="image-diapo">
+            <img
+              src="images/mapping.jpg"
+              alt="Guide Lash Mapping"
+              onerror="this.classList.add('img-manquante')"
+            />
+          </div>
+          <div class="contenu-diapo">
+            <span class="numero-diapo">06 / 08</span>
+            <h3>Styles &amp; Lash Mapping</h3>
+            <p>Fox Eye, Cat Eye, Anime Eye, Doll Eye ou Natural Set selon vos envies.</p>
+            <button type="button" class="bouton-choisir-diapo" data-service="cil_a_cil">
+              Sélectionner Cil à Cil →
+            </button>
+          </div>
+        </article>
+
+        <!-- Slide 7 -->
+        <article class="diapositive">
+          <div class="image-diapo">
+            <img
+              src="images/nails-white.jpg"
+              alt="Vernis permanent blanc sur les pieds"
+              onerror="this.classList.add('img-manquante')"
+            />
+          </div>
+          <div class="contenu-diapo">
+            <span class="numero-diapo">07 / 08</span>
+            <h3>Vernis Permanent Pieds</h3>
+            <p>Finition claire et soignée pour des pieds nets et élégants.</p>
+            <button type="button" class="bouton-choisir-diapo" data-service="vernis_pieds">
+              Sélectionner Vernis Pieds →
+            </button>
+          </div>
+        </article>
+
+        <!-- Slide 8 -->
+        <article class="diapositive">
+          <div class="image-diapo">
+            <img
+              src="images/nails-short.jpg"
+              alt="Soin des pieds et ongles courts soignés"
+              onerror="this.classList.add('img-manquante')"
+            />
+          </div>
+          <div class="contenu-diapo">
+            <span class="numero-diapo">08 / 08</span>
+            <h3>Soin des Pieds &amp; Douceur</h3>
+            <p>Soin complet et finition soignée pour le confort de vos pieds.</p>
+            <button type="button" class="bouton-choisir-diapo" data-service="soin_pieds">
+              Sélectionner Soin des Pieds →
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="indicateurs-points" id="indicateursPoints" aria-label="Indicateurs de diapositives"></div>
+
+    <!-- Aperçu Complémentaire -->
+    <div class="grille-complementaire">
+      <figure class="carte-visuelle">
+        <img
+          src="images/nails-white.jpg"
+          alt="Vernis permanent blanc sur les pieds"
+          onerror="this.classList.add('img-manquante')"
+        />
+        <figcaption>Vernis Permanent Pieds — Fini Net</figcaption>
+      </figure>
+      <figure class="carte-visuelle">
+        <img
+          src="images/nails-short.jpg"
+          alt="Soin des pieds"
+          onerror="this.classList.add('img-manquante')"
+        />
+        <figcaption>Soin des Pieds — Douceur &amp; Confort</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Tarifs -->
+  <section id="tarifs" class="section-page">
+    <div class="ligne-titre">
+      <div>
+        <span class="sur-titre">CARTE DES PRESTATIONS</span>
+        <h2>Tarifs &amp; Sélection</h2>
+      </div>
+      <div class="pastille-total" id="pastilleTotal">Total : 0 DT</div>
+    </div>
+
+    <div id="bandeauOffre" class="bandeau-offre cache">
+      Offre de Fin d'Année activée : Gel capsule + vernis permanent (25 DT), Cil à cil (15 DT) et Vernis permanent pieds (10 DT).
+    </div>
+
+    <div id="grilleServices" class="grille-services"></div>
+  </section>
+
+  <!-- Réservation -->
+  <section id="reservation" class="section-page">
+    <div class="ligne-titre">
+      <div>
+        <span class="sur-titre">RÉSERVATION</span>
+        <h2>Prendre Rendez-vous</h2>
+      </div>
+      <span class="pastille-tel">WhatsApp : 55 601 072</span>
+    </div>
+
+    <div class="grille-reservation">
+      <form id="formulaireResa" class="carte-formulaire" novalidate>
+        <div class="deux-champs">
+          <div class="champ-saisie">
+            <label for="nomComplet">Nom &amp; Prénom</label>
+            <input type="text" id="nomComplet" placeholder="Ex. Nour Ben Salah" />
+          </div>
+          <div class="champ-saisie">
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" placeholder="Ex. 55 000 000" />
+          </div>
+        </div>
+
+        <div class="deux-champs">
+          <div class="champ-saisie">
+            <label for="dateChoisie">Date souhaitée</label>
+            <input type="date" id="dateChoisie" />
+          </div>
+          <div class="champ-saisie">
+            <label>Heure souhaitée</label>
+            <div class="liste-heures" id="listeHeures">
+              <button type="button" class="heure-btn" data-time="09:30">09:30</button>
+              <button type="button" class="heure-btn" data-time="11:30">11:30</button>
+              <button type="button" class="heure-btn" data-time="14:00">14:00</button>
+              <button type="button" class="heure-btn" data-time="16:00">16:00</button>
+              <button type="button" class="heure-btn" data-time="17:30">17:30</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="champ-saisie">
+          <label for="remarques">Style, teinte ou remarque (facultatif)</label>
+          <textarea
+            id="remarques"
+            rows="2"
+            placeholder="Ex. French noire argentée, cil à cil naturel, vernis pieds..."
+          ></textarea>
+        </div>
+
+        <p id="messageErreur" class="message-erreur cache"></p>
+
+        <button type="submit" class="bouton-or pleine-largeur">Préparer Ma Réservation</button>
+      </form>
+
+      <aside class="carte-recap">
+        <h3>Récapitulatif</h3>
+        <p class="mode-recap" id="modeRecap">Formule : Tarifs Normaux</p>
+
+        <div id="detailsSelection" class="details-selection">
+          <p class="texte-discret">Sélectionnez une ou plusieurs prestations.</p>
+        </div>
+
+        <div class="ligne-total">
+          <span>Total estimé</span>
+          <strong id="montantTotal">0 DT</strong>
+        </div>
+
+        <div id="zoneValidation" class="zone-validation cache">
+          <p id="apercuReservation" class="apercu-reservation"></p>
+          <a id="boutonWhatsapp" href="#" target="_blank" rel="noopener noreferrer" class="bouton-whatsapp">
+            Envoyer sur WhatsApp (55 601 072)
+          </a>
+          <button type="button" id="boutonCopier" class="bouton-sombre-contour">Copier le Message</button>
+          <span id="confirmationCopie" class="confirmation-copie cache">Message copié !</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Localisation & Contact -->
+  <section id="localisation" class="section-page">
+    <div class="carte-acces">
+      <div>
+        <span class="sur-titre">LOCALISATION &amp; CONTACT</span>
+        <h2>Rejoindre Nail Studio by Rahma</h2>
+        <p id="texteAdresse">
+          La Soukra, près de Jump Park, Tunisie — Rendez-vous confirmés par message direct.
+        </p>
+      </div>
+      <div class="actions-acces">
+        <a id="lienCarteMaps" href="#" target="_blank" rel="noopener noreferrer" class="bouton-or">
+          Voir sur Google Maps
+        </a>
+        <a id="lienDirectWa" href="#" target="_blank" rel="noopener noreferrer" class="bouton-contour">
+          WhatsApp : 55 601 072
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Historique -->
+  <section class="section-page">
+    <div class="ligne-titre">
+      <div>
+        <span class="sur-titre">HISTORIQUE</span>
+        <h2>Réservations Enregistrées (<span id="compteurHistorique">0</span>)</h2>
+      </div>
+      <button type="button" id="boutonEffacer" class="bouton-texte">Effacer</button>
+    </div>
+    <div id="grilleHistorique" class="grille-historique">
+      <p class="texte-discret">Aucune réservation enregistrée pour le moment.</p>
+    </div>
+  </section>
+
+  <!-- Pied de Page -->
+  <footer class="pied-page">
+    <p>
+      <strong>Nail Studio by Rahma</strong> • Instagram : <code>@nailstudiobyrahma</code> • WhatsApp :
+      <code>55 601 072</code> •
+      <a id="lienFooterMaps" href="#" target="_blank" rel="noopener noreferrer">
+        La Soukra, près de Jump Park, Tunisie
+      </a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
